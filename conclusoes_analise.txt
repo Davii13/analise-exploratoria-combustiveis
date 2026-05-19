@@ -1,0 +1,19 @@
+RELATÓRIO DE CONCLUSÕES - PREÇO DA GASOLINA 2025
+==================================================
+
+* COMPORTAMENTO DO PREÇO MÉDIO NACIONAL:
+  - O preço médio de venda da gasolina no Brasil em 2025 foi de R$ 6.25 por litro.
+  - A mediana de R$ 6.19 mostra que metade das coletas de preços registrou valores abaixo desse limiar.
+  - O preço mais comum praticado nos postos (moda) foi de R$ 5.99.
+  - O desvio padrão de R$ 0.405 indica uma dispersão moderada nos preços em nível nacional.
+
+* DISPARIDADE REGIONAL / ESTADUAL:
+  - O estado com a gasolina mais barata em média foi PI, com valor médio de R$ 5.93.
+  - O estado com a gasolina mais cara em média foi AC, com valor médio de R$ 7.67.
+  - Há uma grande diferença de R$ 1.75 por litro entre a média do estado mais caro e do mais barato, indicando forte influência de fatores regionais (ICMS, custos logísticos e concorrência local).
+
+* EVOLUÇÃO SEMESTRAL (COMPARAÇÃO TEMPORAL):
+  - No 1º Semestre de 2025, o preço médio registrado foi de R$ 6.29.
+  - No 2º Semestre de 2025, o preço médio registrado foi de R$ 6.20.
+  - Houve uma queda de 1.41% no preço médio da gasolina do primeiro para o segundo semestre.
+  - Essa variação semestral indica a tendência macroeconômica do mercado de combustíveis ao longo do ano.
